@@ -16,7 +16,7 @@
 # e.g. 1.10.0 wants rustc: 1.9.0-2016-05-24
 # or nightly wants some beta-YYYY-MM-DD
 # Note that cargo matches the program version here, not its crate version.
-# 1.100.0's src/stage0 compiler_version is 1.99.0 (2026-10-01).
+# 1.100.1's src/stage0 compiler_version is 1.99.0 (2026-10-01).
 %global bootstrap_rust 1.99.0
 %global bootstrap_cargo 1.99.0
 %global bootstrap_channel 1.99.0
@@ -46,7 +46,7 @@
 %bcond_with tests
 
 Name:           rust
-Version:        1.100.0
+Version:        1.100.1
 Release:        1
 Summary:        The Rust Programming Language
 License:        (ASL 2.0 or MIT) and (BSD and MIT)

@@ -6,4 +6,4 @@ sources:
   rust-1.99.0-powerpc64le-unknown-linux-gnu.tar.xz: 0fefd476916abff142174feea6e4e83e53882da7
   rust-1.99.0-riscv64gc-unknown-linux-gnu.tar.xz: 5a9fcc608a0e23428f848a3d45e3375b54974e17
   rust-1.99.0-x86_64-unknown-linux-gnu.tar.xz: 7533f006805c1085f85026270c3f637bf7800b18
-  rustc-1.100.0-src.tar.xz: fa877a4ed5ada190ce35d4d904e8d8b0c02db338
+  rustc-1.100.1-src.tar.xz: 4cc954e090cb9fb7976fb72071816e30e9005395
